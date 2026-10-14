@@ -1,0 +1,49 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.25rem;
+}
+
+.heading-line {
+    width: 90%;
+    color: #0000ff;
+    font-weight: 900;
+    opacity: 1;
+}
+
+.icon {
+    font: 30px;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+}
+
+.alert-succesfully {
+    text-align: center;
+    color: white;
+    margin: 5px;
+    padding: 5px;
+    background-color: rgb(16, 168, 90);
+}
+
+.alert-failure {
+    text-align: center;
+    color: white;
+    margin: 5px;
+    padding: 5px;
+    background-color: rgb(137, 14, 14);
+}
+
+.guide-img {
+    max-width: 50px;
+    max-height: 50px;
+}
+
+.footer-profile {
+    position: fixed;
+    left: 0px;
+    bottom: 0px;
+    height: auto;
+    width: 100%;
+}

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles/style.css">
+
+  <title>Moscow Guide</title>
+</head>
+
+<body>
+  <header class="header sticky-top">
+    <nav class="navbar bg-dark">
+      <div class="container-fluid">
+        <div>
+          <a class="navbar-brand">
+            <img src="images/logo.png" alt="website-logo" width="50" class="img-fluid">
+          </a>
+          <p class="text-white m-0 float-end align-self-end">Moscow Guide</p>
+        </div>
+        <div>
+          <a class="btn btn-primary" href="profile.html" role="button">Личный кабинет</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+
+    <section class="website-description">
+      <div class="alert" role="alert">
+        <p class="alert-text m-0"></p>
+      </div>
+
+      <div class="container bg-secondary my-3">
+        <h1 class="text-center text-white">Добро пожаловать на сайт Moscow Guide!</h1>
+        <div class="row align-items-center">
+          <div class="col-lg-6 text-center p-2">
+            <img src="images/description-img.png" alt="description-image" width="50%" class="img-fluid">
+          </div>
+          <div class="col-lg-6 text-center text-white">
+            <p>
+              Наш сайт предназначен для поиска пешеходных туристических маршрутов по городу Москва.
+              Вы сможете использовать сайт, чтобы найти интересные и красивые маршруты для пеших прогулок по
+              достопримечательностям,
+              паркам, и другим местам города. Сайт предоставляет информацию о различных маршрутах, их длине, описании и
+              особенностях,
+              а также может предложить пользователю интерактивные карты и навигацию для каждого маршрута.
+            </p>
+          </div>
+        </div>
+      </div>
+      <hr class="heading-line mx-auto">
+    </section>
+
+    <section class="website-advantages">
+      <h2 class="text-center mb-2">Преимущетсва нашей компании</h2>
+      <div class="container">
+        <div class="row text-center">
+          <div class="col-lg-4">
+            <img src="images/award-fill.svg" alt="advantage-icon">
+            <p>Обширная база маршрутов</p>
+          </div>
+          <div class="col-lg-4">
+            <img src="images/award-fill.svg" alt="advantage-icon">
+            <p>Детальные описания</p>
+          </div>
+          <div class="col-lg-4">
+            <img src="images/award-fill.svg" alt="advantage-icon">
+            <p>Пользовательские отзывы</p>
+          </div>
+          <div class="col-lg-4">
+            <img src="images/award-fill.svg" alt="advantage-icon">
+            <p>Адаптивный дизайн</p>
+          </div>
+          <div class="col-lg-4">
+            <img src="images/award-fill.svg" alt="advantage-icon">
+            <p>Пользовательские рекомендации</p>
+          </div>
+          <div class="col-lg-4">
+            <img src="images/award-fill.svg" alt="advantage-icon">
+            <p>Советы и рекомендации</p>
+          </div>
+          <div class="col-lg-4">
+            <img src="images/award-fill.svg" alt="advantage-icon">
+            <p>Актуальные события и мероприятия</p>
+          </div>
+          <div class="col-lg-4">
+            <img src="images/award-fill.svg" alt="advantage-icon">
+            <p>Возможность сохранения маршрутов</p>
+          </div>
+          <div class="col-lg-4">
+            <img src="images/award-fill.svg" alt="advantage-icon">
+            <p>Поддержка множества языков</p>
+          </div>
+        </div>
+      </div>
+      <hr class="heading-line mx-auto">
+    </section>
+
+    <section class="routes">
+      <h3 class="text-center"><b>Список пешеходных маршрутов</b></h3>
+      <div class="container-fluid">
+        <nav class="navbar navbar-expand navbar-dark bg-primary text-white">
+          <div class="container-fluid">
+            <div class="collapse navbar-collapse">
+              <div class="main-object-name me-auto">
+                <label for="main-object-name">Основной объект</label>
+                <select name="main-object-name" id="main-object-name" aria-placeholder="Основной объект"
+                  style="width: auto; height: auto;">
+                  <option value="unselected" selected>Не выбрано</option>
+                </select>
+              </div>
+              <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" aria-label="Поиск" id="searchInput" placeholder="Поиск">
+              </form>
+            </div>
+          </div>
+        </nav>
+
+        <div class="table-responsive bg-secondary">
+          <table class="table">
+            <thead class="table-secondary bg-secondary">
+              <tr>
+                <th scope="col">Название</th>
+                <th scope="col">Описание</th>
+                <th scope="col">Основные объекты</th>
+                <th scope="col"></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="col-lg-4"></td>
+                <td class="col-lg-4"></td>
+                <td class="col-lg-4"></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <nav aria-label="page-navigation" id="to-pagination">
+      <ul class="pagination my-2">
+      </ul>
+    </nav>
+
+    <section class="guides" style="display: none;">
+      <h3 class="guides-header text-center"><b></b></h3>
+      <div class="container-fluid">
+        <nav class="navbar navbar-expand navbar-dark bg-primary text-white">
+          <div class="container-fluid">
+            <div class="collapse navbar-collapse">
+              <div class="me-auto">
+                <label for="language">Язык экскурсии</label>
+                <select name="language" id="language" aria-placeholder="Язык экскурсии"
+                  style="width: auto; height: auto;">
+                  <option value="unselected">Не выбрано</option>
+                </select>
+              </div>
+              <form>
+                <label for="experience">Опыт работы</label>
+                <input type="text" name="experience" id="experience-1" placeholder="от"
+                  style="width: 60px; height: 25px;">
+                <input type="text" name="experience" id="experience-2" placeholder="до"
+                  style="width: 60px; height: 25px;">
+              </form>
+            </div>
+          </div>
+        </nav>
+        <div class="table-responsive bg-secondary" id="guidesBody">
+          <table class="table">
+            <thead class="table-secondary bg-secondary">
+              <tr>
+                <th scope="col"></th>
+                <th scope="col">ФИО</th>
+                <th scope="col">Язык</th>
+                <th scope="col">Опыт работы (г.)</th>
+                <th scope="col">Стоимость услуг в час</th>
+                <th scope="col"></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="d-flex justify-content-center">
+                <td class="col-lg-2"></td>
+                <td class="col-lg-2 "></td>
+                <td class="col-lg-2"></td>
+                <td class="col-lg-2"></td>
+                <td class="col-lg-2"></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="my-2 d-flex justify-content-center">
+      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#order-modal">
+        Оформить заказ
+      </button>
+      <div class="modal fade" id="order-modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h1 class="modal-title fs-5" id="exampleModalLabel"><b>Оформление заявки</b></h1>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <div class="container-fluid">
+                <form>
+                  <div class="row">
+                    <div class="guide-name col-md-12">ФИО гида:</div>
+                    <div class="route-name col-md-12">Название маршрута:</div>
+                  </div>
+                  <div class="row">
+                    <div class="col-md-4">
+                      <label for="date">Дата экскурсии:</label>
+                      <input type="date" name="excursion" id="date" style="width: 100px; height: 25px;">
+                    </div>
+                    <div class="col-md-3">
+                      <label for="time">Время начала:</label>
+                      <input type="time" name="excursion" id="time" min="09:00" max="23:00" step="1800"
+                        style="width: 100px; height: 25px;">
+                    </div>
+                    <div class="col-md-4">
+                      <label for="duration">Длительность экскурсии:</label>
+                      <select name="duration" id="duration" style="width: 100px; height: 25px;">
+                        <option value="1-hour">1 час</option>
+                        <option value="2-hours">2 часа</option>
+                        <option value="3-hours">3 часа</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="col-sm-12 my-3">
+                      <label for="quantity">Количество человек:</label>
+                      <div class="col-sm-12">
+                        <input type="number" name="quantity" id="quantity" min="1" max="20"
+                          style="width: 100px; height: 25px;">
+                      </div>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <h3>Дополнительные опции:</h3>
+                    <div class="col-md-6">
+                      <input type="checkbox" name="option" id="optioin1">
+                      <label for="option1">Скидка для школьников и студентов</label>
+                      <p>При выборе опции стоимость уменьшится на 15%.</p>
+                    </div>
+                    <div class="col-md-6">
+                      <input type="checkbox" name="option" id="optioin2">
+                      <label for="option2">Сувениры для посетителей</label>
+                      <p>При выборе опции стоимость увеличивится на 500 рублей для каждого посетителя.</p>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="col-md-12">Итоговая стоимость: ...</div>
+                  </div>
+                </form>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отменить</button>
+              <button type="button" class="btn btn-primary">Отправить</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer bg-dark">
+    <div class="container text-white mx-2 p-3">
+      &copy; Moscow Guide
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+    crossorigin="anonymous"></script>
+  <script src="main.js" defer></script>
+</body>
+
+</html>

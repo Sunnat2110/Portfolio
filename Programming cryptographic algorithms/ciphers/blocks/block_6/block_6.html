@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+        href="D:\Programming cryptographic algorithms\ciphers\blocks\block_6\block_6-styles\block_6.css">
+    <title>Криптография</title>
+</head>
+
+<body>
+    <header>
+        <nav class="nav bg-dark align-items-center">
+            <a href="D:\Programming cryptographic algorithms\home_page\index.html" class="nav-item nav-link"><img
+                    src="D:\Programming cryptographic algorithms\home_page\home_page_images\logo.png"
+                    style="height: 50px; width: 50px;" alt="logo"></a>
+            <a href="D:\Programming cryptographic algorithms\home_page\index.html"
+                class="nav-item nav-link active">Главная</a>
+            <a href="D:\Programming cryptographic algorithms\ciphers\ciphers.html" class="nav-item nav-link">Шифры</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="cipher-details my-5">
+            <div class="container">
+                <div class="card-group">
+                    <div class="card">
+                        <img src="block_6_images/block-6-image.png" class="card-img-top p-2" alt="a5/1-image">
+                        <div class="card-body">
+                            <h5 class="card-title"><b>A5/1</b></h5>
+                            <p class="card-text">
+                                A5/1 - это симметричный поточный шифр, который широко используется для защиты
+                                конфиденциальности в сотовых сетях стандарта GSM (Global System for Mobile
+                                Communications). Разработанный в 1987 году и впервые применен в сотовых сетях в 1991
+                                году, A5/1 был предназначен для шифрования голосовой связи и данных перед их передачей
+                                по радиоканалу.
+                                Основными компонентами A5/1 являются три линейно-сдвиговых регистра с обратной связью
+                                (LFSR) и функция сложения по модулю два. Эти регистры образуют ключевое расписание,
+                                которое генерирует псевдослучайную последовательность битов, которая затем комбинируется
+                                с открытым текстом для создания шифрованного сообщения.</p>
+                            <p><a href="D:\Programming cryptographic algorithms\ciphers\blocks\block_6\A5-1\A5-1.html"
+                                    class="btn btn-primary card-text-link">Перейти к
+                                    шифротару</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="block_6_images/block-6-image.png" class="card-img-top p-2" alt="a5/2-image">
+                        <div class="card-body">
+                            <h5 class="card-title"><b>A5/2</b></h5>
+                            <p class="card-text">A5/2 - это один из трех поточных шифров (A5/1, A5/2, A5/3),
+                                использованных в стандарте GSM (Global System for Mobile Communications) для шифрования
+                                голосовой связи и данных в сотовых сетях. Разработанный в 1987 году, A5/2 представляет
+                                собой упрощенную версию шифра A5/1 с целью уменьшения сложности реализации на старых и
+                                менее мощных устройствах.
+                                В отличие от A5/1, который основан на трем линейно-сдвиговых регистрах с обратной связью
+                                (LFSR), A5/2 использует всего два LFSR и несколько других модификаций. Это делает его
+                                менее сложным в реализации, но в то же время менее стойким к криптографическим атакам по
+                                сравнению с A5/1.</p>
+                            <p><a href="D:\Programming cryptographic algorithms\ciphers\blocks\block_6\A5-2\A5-2.html"
+                                    class="btn btn-primary card-text-link">Перейти к шифротару</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="footer bg-dark p-3">
+        <div class="container">
+            &copy; Москва 2023
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous">
+        </script>
+</body>
+
+</html>

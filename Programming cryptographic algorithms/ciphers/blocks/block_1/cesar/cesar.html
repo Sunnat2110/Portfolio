@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cesar.css">
+    <script src="cesar.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300&display=swap" rel="stylesheet">
+    <title>Криптография</title>
+</head>
+
+
+
+<body>
+    <header>
+        <nav class="nav bg-dark align-items-center">
+            <a href="D:\Programming cryptographic algorithms\home_page\index.html" class="nav-item nav-link"><img
+                    src="D:\Programming cryptographic algorithms\home_page\home_page_images\logo.png"
+                    style="height: 50px; width: 50px;" alt="logo"></a>
+            <a href="D:\Programming cryptographic algorithms\home_page\index.html"
+                class="nav-item nav-link active">Главная</a>
+            <a href="D:\Programming cryptographic algorithms\ciphers\ciphers.html" class="nav-item nav-link">Шифры</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="calculator my-5">
+            <h4 class="text-center">Шифр Цезаря</h4>
+            <form>
+                <div class="d-flex justify-content-center mb-2">
+                    <textarea name="enter-text" cols="80%" rows="10" placeholder="Введите текст" class="textarea"></textarea>
+                </div>
+                <div class="d-flex justify-content-center mb-2 gap-2">
+                    <label for="number">Введите ключ:</label>
+                    <input type="number" name="shift" id="shift" min="1" max="31">
+                </div>
+                
+                <div class="d-flex justify-content-center gap-2">
+                    <button class="btn btn-primary action">Зашифровать</button>
+                    <button class="btn btn-primary action">Расшифровать</button>
+                </div>
+                <div class="text-center mb-5 p-2 converted-text active">
+                </div>
+            </form>
+        </section>
+    </main>
+
+</body>
+
+<footer class="footer bg-dark p-3">
+    <div class="container">
+        &copy; Москва 2023
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous">
+    </script>
+
+</html>

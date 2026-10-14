@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="D:\Programming cryptographic algorithms\ciphers\styles\ciphers_styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300&display=swap" rel="stylesheet">
+    <title>Криптография</title>
+</head>
+
+<body>
+    <header class="sticky-top">
+        <nav class="nav bg-dark align-items-center">
+            <a href="D:\Programming cryptographic algorithms\home_page\index.html" class="nav-item nav-link"><img
+                    src="D:\Programming cryptographic algorithms\home_page\home_page_images\logo.png"
+                    style="height: 50px; width: 50px;" alt="logo"></a>
+            <a href="D:\Programming cryptographic algorithms\home_page\index.html"
+                class="nav-item nav-link active">Главная</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="ciphers my-5">
+            <div class="container-fluid">
+                <div class="row gap-5 justify-content-center mt-5">
+                    <div class="card col-lg-4" style="width: 300px;">
+                        <img src="blocks/blocks_images/block-1-image.png" class="w-100 border-bottom"
+                            alt="block-1-image">
+                        <div class="card-body">
+                            <h5 class="card-title text-center"><b>Шифры однозначной замены</b></h5>
+                            <p class="card-text text-center">Шифры замены (или подстановки) – это класс шифров, в
+                                которых
+                                каждой букве алфавита ставится в соответствие шифробозначение: буква, цифра, символ или
+                                какая-нибудь их комбинация.</p>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item text-center"><a href="blocks/block_1/atbash/atbash.html"
+                                    class="list-group-link">Шифр Атбаш</a></li>
+                            <li class="list-group-item text-center"><a href="blocks/block_1/cesar/cesar.html"
+                                    class="list-group-link">Шифр Цезаря</a></li>
+                            <li class="list-group-item text-center"><a
+                                    href="blocks/block_1/polybius_quadratus/polybius_quadratus.html"
+                                    class="list-group-link">Квадрат Полибия</a></li>
+                        </ul>
+                        <div class="card-body text-center">
+                            <a href="blocks/block_1/block_1.html" class="card-link btn btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+
+                    <div class="card col-lg-4" style="width: 300px;">
+                        <img src="blocks/blocks_images/block-2-image.png" class="w-100 border-bottom"
+                            alt="block-2-image">
+                        <div class="card-body">
+                            <h5 class="card-title text-center"><b>Шифры многозначной замены</b></h5>
+                            <p class="card-text text-center">Шифры замены (или подстановки) – это класс шифров, в
+                                которых
+                                каждой букве алфавита ставится в соответствие шифробозначение: буква, цифра, символ или
+                                какая-нибудь их комбинация.</p>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_2\tritemius\tritemius.html"
+                                    class="list-group-link">Шифр Тритемия</a></li>
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_2\belazo\belazo.html"
+                                    class="list-group-link">Шифр Белазо</a></li>
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_2\vizhener\vizhener.html"
+                                    class="list-group-link">Шифр Виженера</a></li>
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_2\block_2.html"
+                                    class="list-group-link">S-блок замены ГОСТ Р 34.12-2015</a></li>
+                        </ul>
+                        <div class="card-body text-center">
+                            <a href="blocks/block_2/block_2.html" class="card-link btn btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+
+                    <div class="card col-lg-4" style="width: 300px;">
+                        <img src="blocks/blocks_images/block-3-image.png" class="w-100 border-bottom"
+                            alt="block-3-image">
+                        <div class="card-body">
+                            <h5 class="card-title text-center"><b>Шифры блочной замены</b></h5>
+                            <p class="card-text text-center">Шифры замены (или подстановки) – это класс шифров, в
+                                которых
+                                каждой букве алфавита ставится в соответствие шифробозначение: буква, цифра, символ или
+                                какая-нибудь их комбинация.</p>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_3\matrix-cipher\matrix.html"
+                                    class="list-group-link">Матричный шифр</a></li>
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_3\pleifer\pleifer.html"
+                                    class="list-group-link">Шифр Плейфера</a></li>
+                        </ul>
+                        <div class="card-body text-center">
+                            <a href="blocks/block_3/block_3.html" class="card-link btn btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row gap-5 justify-content-center mt-5">
+                    <div class="card col-lg-4" style="width: 300px;">
+                        <img src="blocks/blocks_images/block-4-image.png" class="w-100 border-bottom"
+                            alt="block-4-image">
+                        <div class="card-body">
+                            <h5 class="card-title text-center"><b>Шифры перестановки</b></h5>
+                            <p class="card-text text-center">Шифр перестановки - это метод симметричного шифрования, в
+                                котором элементы исходного открытого текста меняют местами. Элементами текста могут быть
+                                отдельные символы (самый распространённый случай), пары букв, тройки букв,
+                                комбинирование этих случаев и так далее.</p>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_4\vertical-repositioning\vertical.html"
+                                    class="list-group-link">Вертикальная
+                                    перестановка</a></li>
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_4\cardano-grille\cardano.html"
+                                    class="list-group-link">Решетка
+                                    Кардано</a></li>
+                            <li class="list-group-item text-center"><a href="" class="list-group-link">Сеть Фейстеля</a>
+                            </li>
+                        </ul>
+                        <div class="card-body text-center">
+                            <a href="blocks/block_4/block_4.html" class="card-link btn btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+
+                    <div class="card col-lg-4" style="width: 300px;">
+                        <img src="blocks/blocks_images/block-5-image.png" class="w-100 border-bottom"
+                            alt="block-5-image">
+                        <div class="card-body">
+                            <h5 class="card-title text-center"><b>Шифры гаммирования</b></h5>
+                            <p class="card-text text-center">Гаммирование, или Шифр XOR, - метод симметричного
+                                шифрования, заключающийся в «наложении» последовательности, состоящей из случайных
+                                чисел, на открытый текст.
+                            </p>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_5\shannon's-notebook\shannon.html"
+                                    class="list-group-link">Одноразовый
+                                    блокнот К. Шеннона</a></li>
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_5\34.13-2015\34.13-2015.html"
+                                    class="list-group-link">Гаммирование ГОСТ
+                                    Р 34.13-2015</a></li>
+                        </ul>
+                        <div class="card-body text-center">
+                            <a href="blocks/block_5/block_5.html" class="card-link btn btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+
+                    <div class="card col-lg-4" style="width: 300px;">
+                        <img src="blocks/blocks_images/block-6-image.png" class="w-100 border-bottom"
+                            alt="block-6-image">
+                        <div class="card-body">
+                            <h5 class="card-title text-center"><b>Поточные шифры</b></h5>
+                            <p class="card-text text-center">Поточный шифр - это симметричный
+                                шифр, в котором каждый символ открытого текста преобразуется в символ шифрованного
+                                текста в зависимости не только от используемого ключа, но и от его расположения в потоке
+                                открытого текста.</p>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_6\A5-1\A5-1.html"
+                                    class="list-group-link">A5/1</a></li>
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_6\A5-2\A5-2.html"
+                                    class="list-group-link">A5/2</a></li>
+                        </ul>
+                        <div class="card-body text-center">
+                            <a href="blocks/block_6/block_6.html" class="card-link btn btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row gap-5 justify-content-center mt-5">
+
+                    <div class="card col-lg-4" style="width: 300px;">
+                        <img src="blocks/blocks_images/block-7-image.png" class="w-100 border-bottom"
+                            alt="block-7-image">
+                        <div class="card-body">
+                            <h5 class="card-title text-center"><b>Комбинационные шифры</b></h5>
+                            <p class="card-text text-center">Комбинационные шифры - это криптографические алгоритмы,
+                                которые преобразуют входные данные в выходные данные с помощью фиксированной
+                                последовательности операций, не используя внешние ключи или состояния. </p>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_7\MAGMA\magma.html"
+                                    class="list-group-link">МАГМА</a></li>
+                            <li class="list-group-item text-center"><a href="" class="list-group-link">ГОСТ 28147-89</a>
+                            </li>
+                            <li class="list-group-item text-center"><a href="" class="list-group-link">AES</a></li>
+                            <li class="list-group-item text-center"><a href="D:\Programming cryptographic algorithms\ciphers\blocks\block_7\KUZNECHIK\kuznechik.html" class="list-group-link">КУЗНЕЧИК</a></li>
+                        </ul>
+                        <div class="card-body text-center">
+                            <a href="blocks/block_7/block_7.html" class="card-link btn btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+
+                    <div class="card col-lg-4" style="width: 300px;">
+                        <img src="blocks/blocks_images/block-8-image.png" class="w-100 border-bottom"
+                            alt="block-8-image">
+                        <div class="card-body">
+                            <h5 class="card-title text-center"><b>Асимметричные шифры</b></h5>
+                            <p class="card-text text-center">Асимметричные шифры - это криптографические алгоритмы,
+                                которые используют два ключа: открытый и закрытый. Открытый ключ используется для
+                                шифрования данных, а закрытый ключ используется для их расшифровки. </p>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_8\RSA\rsa.html"
+                                    class="list-group-link">RSA</a></li>
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_8\Elgamal\elgamal.html"
+                                    class="list-group-link">ELGAMAL</a></li>
+                            <li class="list-group-item text-center"><a href="" class="list-group-link">ECC - с
+                                    использованием абсциссы точки</a></li>
+                        </ul>
+                        <div class="card-body text-center">
+                            <a href="blocks/block_8/block_8.html" class="card-link btn btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+                    <div class="card col-lg-4" style="width: 300px;">
+                        <img src="blocks/blocks_images/block-9-image.png" class="w-100 border-bottom"
+                            alt="block-9-image">
+                        <div class="card-body">
+                            <h5 class="card-title text-center"><b>Генерация цифровых подписей</b></h5>
+                            <p class="card-text text-center">Генерация цифровой подписи - это процесс создания
+                                электронной подписи, которая может быть использована для аутентификации отправителя
+                                сообщения и целостности данных.</p>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_9\RSA\rsa.html"
+                                    class="list-group-link">RSA</a></li>
+                            <li class="list-group-item text-center"><a href="D:\Programming cryptographic algorithms\ciphers\blocks\block_9\Elgamal" class="list-group-link">ELGAMAL</a></li>
+                        </ul>
+                        <div class="card-body text-center">
+                            <a href="blocks/block_9/block_9.html" class="card-link btn btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="row gap-5 justify-content-center mt-5">
+                    <div class="card col-lg-4" style="width: 300px;">
+                        <img src="blocks/blocks_images/block-10-image.png" class="w-100 border-bottom"
+                            alt="block-10-image">
+                        <div class="card-body">
+                            <h5 class="card-title text-center"><b>ГОСТ Р 34-10</b></h5>
+                            <p class="card-text text-center">ГОСТ Р 34-10-94 и ГОСТ Р 34-10-2012 - это стандарты
+                                криптографических алгоритмов, разработанные в России для обеспечения безопасности
+                                информации.</p>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_10\34.10-94\34.10-94.html"
+                                    class="list-group-link">ГОСТ Р
+                                    34.10-94</a></li>
+                            <li class="list-group-item text-center"><a href="" class="list-group-link">ГОСТ Р
+                                    34.10-2012</a></li>
+                        </ul>
+                        <div class="card-body text-center">
+                            <a href="blocks/block_10/block_10.html" class="card-link btn btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+
+                    <div class="card col-lg-4" style="width: 300px;">
+                        <img src="blocks/blocks_images/block-11-image.png" class="w-100 border-bottom"
+                            alt="block-11-image">
+                        <div class="card-body">
+                            <h5 class="card-title text-center"><b>Обмен ключами по алгоритму Диффи-Хеллмана</b></h5>
+                            <p class="card-text text-center">Алгоритм Диффи-Хеллмана — это криптографический протокол,
+                                который позволяет двум или более сторонам установить общий секретный ключ через открытые
+                                каналы связи. Протокол основан на сложности задачи дискретного логарифмирования.</p>
+                        </div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item text-center"><a
+                                    href="D:\Programming cryptographic algorithms\ciphers\blocks\block_11\Diffie-Hellman\diffie-hellman.html"
+                                    class="list-group-link">Diffie-Hellman</a></li>
+                        </ul>
+                        <div class="card-body text-center">
+                            <a href="blocks/block_11/block_11.html" class="card-link btn btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer bg-dark p-3">
+        <div class="container">
+            &copy; Москва 2023
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous">
+        </script>
+</body>
+
+</html>

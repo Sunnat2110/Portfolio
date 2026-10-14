@@ -1,0 +1,21 @@
+main {
+    font-family: 'Lato', sans-serif;
+    font-size: 1.25rem;
+}
+
+header {
+    font-size: 1.25rem;
+}
+
+.converted-text {
+    word-wrap: break-word;
+}
+
+footer {
+    font-family: 'Lato', sans-serif;
+    font-size: 1.25rem;
+    color: white;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}

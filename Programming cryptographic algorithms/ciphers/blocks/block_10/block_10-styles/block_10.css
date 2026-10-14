@@ -1,0 +1,18 @@
+main {
+    font-family: 'Lato', sans-serif;
+    font-size: 1.25rem;
+}
+
+header {
+    font-size: 1.25rem;
+}
+
+.card-text-link {
+    text-decoration: none;
+}
+
+footer {
+    font-family: 'Lato', sans-serif;
+    color: white;
+    font-size: 1.25rem;
+}

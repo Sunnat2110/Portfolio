@@ -1,0 +1,18 @@
+# Кэш
+__pycache__/
+*.py[cod]
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ve/
+
+.env
+.env.*
+
+node_modules/
+
+.idea/
+.DS_Store
+Thumbs.db

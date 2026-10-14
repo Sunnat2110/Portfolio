@@ -1,0 +1,60 @@
+main {
+    font-family: 'Lato', sans-serif;
+    font-size: 1.25rem;
+}
+
+header {
+    font-size: 1.25rem;
+}
+
+.converted-text {
+    word-wrap: break-word;
+}
+
+.matrix-input {
+    padding: 5px;
+    margin: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+.matrix-encrypt {
+    display: flex;
+    justify-content: center;
+}
+
+.input-encrypt {
+    border-radius: 10px;
+    width: 50px;
+    border: black 1px solid;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.input-decrypt {
+    border-radius: 10px;
+    width: 50px;
+    border: black 1px solid;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.input-check {
+    border-radius: 10px;
+    width: 50px;
+    border: black 1px solid;
+    margin-left: 10px;
+}
+
+.check-matrix {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+
+footer {
+    font-family: 'Lato', sans-serif;
+    font-size: 1.25rem;
+    color: white;
+}
